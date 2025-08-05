@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="main">
+        <div id="loader">
+            <div class="spinner"></div>
+        </div>
+        <header class="header">
+            <h3>DashBoard</h3>
+            <div class="header-btns">
+                <i class="fa-solid fa-xmark"></i>
+                <button class="header-btn" onclick="openModal()">Add Products</button>
+                <button class="header-btn" id="logout">Logout</button>
+            </div>
+            <div class="toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+        <main>
+            <div class="info">
+                <h2 id="UserName">Hasnain</h2>
+                <h5 id="UserEmail">hasnain5f7@gmial.com</h5>
+            </div>
+            <div class="products">
+                <h2>Products</h2>
+                <div class="product-card-container">
+                    <p>You didn't have any products yet</p>
+                    
+                </div>
+
+            </div>
+            <div class="modal" id="productModal">
+                <div class="modal-content">
+                    <span class="close-btn" onclick="closeModal()">&times;</span>
+                    <h3>Add New Product</h3>
+                    <form id="productForm">
+                        <input type="text" name="name" placeholder="Product Name" required>
+                        <textarea placeholder="Product Description" name="des" required></textarea>
+                        <input type="number" placeholder="Price" required name="price">
+                        <input type="url" placeholder="Image URL" required name="url">
+                        <button type="submit" id="addProductbtn">Add Product</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script type="module" src="dashboard.js"></script>
+</body>
+
+</html>
