@@ -6,7 +6,7 @@ onAuthStateChanged(auth, async (user) => {
     if (user) {
         const userData = await getDoc(doc(db, 'users', user.uid))
         if (userData.exists()) {
-            window.location.href = './Pages/Dashboard/Dashboard.html';
+            window.location.href = './Pages/Dashboard/DashBoard.html';
         } 
         else {
             console.error('User data not found in Firestore');
